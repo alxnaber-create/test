@@ -1,0 +1,3 @@
+# Supabase project credentials are public frontend config. Never commit privileged service keys.
+.DS_Store
+*.log

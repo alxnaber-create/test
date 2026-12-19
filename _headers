@@ -1,0 +1,15 @@
+# Static hosting security headers (Cloudflare Pages format)
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Cross-Origin-Opener-Policy: same-origin
+/index.html
+  Cache-Control: no-cache
+/*.css
+  Cache-Control: public, max-age=86400
+/*.js
+  Cache-Control: public, max-age=3600
+/supabase/*
+  X-Robots-Tag: noindex
